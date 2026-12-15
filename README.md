@@ -62,7 +62,6 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🎯 [**AI Faculty Assessment Platform**](https://github.com/nainaasharmaa/faculty-assessment-platform) | AI resume screening, AI classroom simulation, live coding tests and a weighted readiness scorecard. Live pilot at 5 of 26 campuses | Next.js, FastAPI, pgvector, Judge0 |
 | 🤖 [**Smart Data Insight Agent**](https://github.com/nainaasharmaa/SmartDataInsightAgent) | Upload a CSV, ask questions in plain English (RAG) | LangChain, OpenAI, Chroma, Streamlit |
 | 🧠 [**Depression Monitoring System**](https://github.com/nainaasharmaa/DMS) | NLP + ML screening app. Top 10 at ABESIT Hackathon | React, Flask, NLP |
 | 📦 [**Backorder Prediction**](https://github.com/nainaasharmaa/Backorder-Prediction) | End-to-end ML pipeline, deployed as a live app | scikit-learn, Streamlit |
